@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>东莞市大朗镇喜杰商行｜烟酒 · 槟榔 · 到店选购</title>
+  <meta name="description" content="喜杰商行位于广东省东莞市大朗镇，主营烟酒、槟榔等日用货品。电话 13537426732，微信 xj13729936723，点击地址可跳转高德地图导航。" />
+  <meta name="keywords" content="喜杰商行,东莞大朗,大朗镇商行,烟酒,槟榔,大朗烟酒,大朗槟榔" />
+  <meta name="theme-color" content="#2b170b" />
+  <meta property="og:title" content="东莞市大朗镇喜杰商行" />
+  <meta property="og:description" content="主营烟酒、槟榔，欢迎到店选购。电话 13537426732，微信 xj13729936723。" />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "喜杰商行",
+    "telephone": "13537426732",
+    "description": "广东省东莞市大朗镇喜杰商行，主营烟酒、槟榔等日用货品。",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "广东省",
+      "addressLocality": "东莞市",
+      "streetAddress": "大朗镇喜杰商行"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --gold: #e8c275;
+      --gold-bright: #ffd98a;
+      --brown-deep: #2b170b;
+      --brown-mid: #5a3218;
+      --brown-soft: #7a4a26;
+      --text: #f7ece0;
+      --muted: #d8c4aa;
+      --line: rgba(232, 194, 117, 0.18);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background: linear-gradient(160deg, #241207 0%, #4a2812 45%, #6b3d1f 100%);
+      background-attachment: fixed;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--gold-bright);
+      outline-offset: 2px;
+    }
+
+    /* ===== 顶部任务栏 ===== */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(35, 19, 9, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 14px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: nowrap;
+    }
+
+    .logo {
+      flex-shrink: 0;
+      white-space: nowrap;
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--gold-bright);
+      letter-spacing: 1px;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 6px;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-link {
+      color: var(--text);
+      margin-left: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 15px;
+      transition: color .25s, background .25s, box-shadow .25s;
+    }
+
+    .nav-link:hover { color: var(--gold-bright); }
+
+    .nav-link.active {
+      color: var(--brown-deep);
+      background: linear-gradient(135deg, var(--gold), var(--gold-bright));
+      box-shadow: 0 0 14px rgba(232, 194, 117, 0.55);
+    }
+
+
+    /* ===== 区块 ===== */
+    section {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 84px 22px;
+    }
+
+    .card {
+      background: rgba(40, 22, 11, 0.55);
+      border: 2px solid rgba(232, 194, 117, 0.14);
+      border-radius: 18px;
+      padding: 34px;
+      transition: border-color .35s ease, box-shadow .35s ease, transform .35s ease, background .35s ease;
+    }
+
+    .card.gold-active {
+      border-color: var(--gold);
+      background: rgba(255, 245, 230, 0.09);
+      box-shadow: 0 0 26px rgba(232, 194, 117, 0.28), inset 0 0 18px rgba(232, 194, 117, 0.08);
+      transform: translateY(-3px);
+    }
+
+    h2 {
+      font-size: 30px;
+      color: var(--gold-bright);
+      margin-bottom: 26px;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+
+    /* ===== 首屏 ===== */
+    .hero {
+      min-height: calc(100vh - 68px);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 58px);
+      color: var(--gold-bright);
+      margin-bottom: 18px;
+      letter-spacing: 3px;
+      text-shadow: 0 3px 18px rgba(0, 0, 0, 0.45);
+    }
+
+    .hero p {
+      font-size: 19px;
+      color: var(--muted);
+      max-width: 640px;
+      margin-bottom: 30px;
+    }
+
+    .hero-tags {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .tag {
+      border: 1px solid var(--gold);
+      color: var(--gold-bright);
+      padding: 8px 20px;
+      border-radius: 999px;
+      font-size: 15px;
+      background: rgba(232, 194, 117, 0.08);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .item {
+      background: rgba(0, 0, 0, 0.18);
+      border: 1px solid rgba(232, 194, 117, 0.18);
+      border-radius: 16px;
+      padding: 26px;
+    }
+
+    .item h3 {
+      color: var(--gold);
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+
+    .item p { color: #efe2d4; }
+
+    /* ===== 联系 ===== */
+    .contact-list { display: grid; gap: 20px; }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      background: rgba(0, 0, 0, 0.18);
+      border: 1px solid rgba(232, 194, 117, 0.18);
+      border-radius: 16px;
+      padding: 22px 24px;
+    }
+
+    .contact-label {
+      font-size: 18px;
+      color: var(--gold-bright);
+      font-weight: 600;
+    }
+
+    .contact-value {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 18px;
+      word-break: break-all;
+    }
+
+    .contact-data { color: var(--cream, #f7ece0); }
+
+    a.action {
+      display: inline-block;
+      color: var(--brown-deep);
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      transition: filter .25s, transform .25s;
+    }
+
+    a.action:hover { filter: brightness(1.08); transform: translateY(-1px); }
+
+    .copy-btn {
+      background: transparent;
+      border: 1px solid var(--gold);
+      color: var(--gold-bright);
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      transition: background .25s;
+    }
+
+    .copy-btn:hover { background: rgba(232, 194, 117, 0.12); }
+
+    .note {
+      margin-top: 24px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: rgba(232, 194, 117, 0.08);
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px 96px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* ===== 回到顶部 ===== */
+    #toTop {
+      position: fixed;
+      right: 24px;
+      bottom: 28px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 1px solid var(--gold);
+      background: rgba(43, 23, 11, 0.92);
+      color: var(--gold-bright);
+      font-size: 22px;
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .3s, transform .3s, background .3s;
+      z-index: 99;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+    }
+
+    #toTop.show { opacity: 1; pointer-events: auto; }
+    #toTop:hover { background: var(--gold); color: var(--brown-deep); }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 34px;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--gold-bright);
+      color: var(--brown-deep);
+      padding: 10px 20px;
+      border-radius: 10px;
+      opacity: 0;
+      transition: opacity .3s, transform .3s;
+      z-index: 200;
+      font-weight: 700;
+    }
+
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 760px) {
+      .nav-inner { gap: 10px; padding: 12px 14px; }
+      .logo { font-size: 17px; letter-spacing: 0; }
+      .nav-links {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: flex-end;
+        gap: 2px;
+      }
+      .nav-link { padding: 8px 8px; font-size: 13px; white-space: nowrap; }
+      section { padding: 64px 16px; }
+      .card { padding: 26px 22px; }
+      .contact-row { align-items: flex-start; flex-direction: column; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-inner">
+      <a class="logo" href="#home">喜杰商行</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a class="nav-link active" href="#home">首页</a></li>
+          <li><a class="nav-link" href="#goods">主营</a></li>
+          <li><a class="nav-link" href="#service">服务</a></li>
+          <li><a class="nav-link" href="#contact">联系</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== 首页 ===== -->
+    <section id="home" class="card hero">
+      <h1>喜杰商行</h1>
+      <p>广东省东莞市大朗镇本地商行，主营烟酒、槟榔等日用货品，货品实在，欢迎新老顾客到店选购。</p>
+      <div class="hero-tags">
+        <span class="tag">烟酒</span>
+        <span class="tag">槟榔</span>
+        <span class="tag">到店选购</span>
+      </div>
+    </section>
+
+    <!-- ===== 主营 ===== -->
+    <section id="goods" class="card">
+      <h2>主营项目</h2>
+      <div class="grid">
+        <div class="item">
+          <h3>烟酒</h3>
+          <p>日常烟酒品类，具体货品与价格以到店当日实际陈列为准，欢迎电话或微信咨询。</p>
+        </div>
+        <div class="item">
+          <h3>槟榔</h3>
+          <p>多款槟榔可选，按到店当日货品为准；槟榔有害健康，请勿过量。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 服务 ===== -->
+    <section id="service" class="card">
+      <h2>到店服务</h2>
+      <div class="grid">
+        <div class="item">
+          <h3>位置方便</h3>
+          <p>位于大朗镇，点击联系页地址，可直接跳转高德地图查看位置并导航。</p>
+        </div>
+        <div class="item">
+          <h3>电话咨询</h3>
+          <p>来之前可先打电话，确认货品和营业时间，避免耽误时间。</p>
+        </div>
+        <div class="item">
+          <h3>微信联系</h3>
+          <p>复制微信号添加好友，说明需要的品类，方便到店前提前留意。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 联系 ===== -->
+    <section id="contact" class="card">
+      <h2>联系我们</h2>
+      <div class="contact-list">
+        <div class="contact-row">
+          <span class="contact-label">电话号码</span>
+          <span class="contact-value">
+            <span class="contact-data js-phone">13537426732</span>
+            <a class="action js-tel" href="tel:13537426732">拨打</a>
+          </span>
+        </div>
+
+        <div class="contact-row">
+          <span class="contact-label">微信号</span>
+          <span class="contact-value">
+            <span class="contact-data" id="wxText">xj13729936723</span>
+            <button class="copy-btn js-copy-wx" type="button">复制微信号</button>
+          </span>
+        </div>
+
+        <div class="contact-row">
+          <span class="contact-label">门店地址</span>
+          <span class="contact-value">
+            <span class="contact-data">广东省东莞市大朗镇喜杰商行</span>
+            <a class="action js-map" target="_blank" rel="noopener noreferrer">高德地图导航</a>
+          </span>
+        </div>
+      </div>
+      <div class="note">
+        本站仅作门店信息展示，不在线下单；不向未成年人销售烟酒，具体货品、价格与营业时间以门店实际情况为准。
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> 喜杰商行 · 广东省东莞市大朗镇
+  </footer>
+
+  <button id="toTop" type="button" aria-label="回到顶部">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite">已复制</div>
+
+  <script>
+    /* ===== 门店静态配置：只改这里即可 ===== */
+    var store = {
+      phone: '13537426732',
+      wechat: 'xj13729936723',
+      name: '喜杰商行',
+      address: '广东省东莞市大朗镇喜杰商行'
+    };
+
+    var $ = function (id) { return document.getElementById(id); };
+
+    /* ===== 基础信息渲染 ===== */
+    $('year').textContent = new Date().getFullYear();
+    $('wxText').textContent = store.wechat;
+
+    document.querySelectorAll('.js-phone').forEach(function (el) {
+      el.textContent = store.phone;
+    });
+
+    document.querySelectorAll('.js-tel').forEach(function (el) {
+      el.href = 'tel:' + store.phone;
+    });
+
+    var mapKeyword = encodeURIComponent(store.name + ' ' + store.address);
+    var mapUrl = 'https://uri.amap.com/search?keyword=' + mapKeyword +
+      '&city=' + encodeURIComponent('东莞') + '&callnative=1';
+    document.querySelectorAll('.js-map').forEach(function (el) {
+      el.href = mapUrl;
+    });
+
+    /* ===== 复制微信号 ===== */
+    function showToast(msg) {
+      var toast = $('toast');
+      toast.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(function () { toast.classList.remove('show'); }, 1600);
+    }
+
+    function fallbackCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('微信号已复制');
+      } catch (e) {
+        showToast('复制失败，请手动记录：' + text);
+      }
+      document.body.removeChild(ta);
+    }
+
+    document.querySelectorAll('.js-copy-wx').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(store.wechat).then(
+            function () { showToast('微信号已复制'); },
+            function () { fallbackCopy(store.wechat); }
+          );
+        } else {
+          fallbackCopy(store.wechat);
+        }
+      });
+    });
+
+    /* ===== 滚动监听：当前区块金色点亮 + 导航高亮 ===== */
+    var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+    var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+
+    function setActive(id) {
+      sections.forEach(function (sec) {
+        sec.classList.toggle('gold-active', sec.id === id && sec.id !== 'home');
+      });
+      links.forEach(function (link) {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+      });
+    }
+
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) setActive(entry.target.id);
+        });
+      }, { rootMargin: '-30% 0px -50% 0px' });
+      sections.forEach(function (sec) { io.observe(sec); });
+    } else {
+      window.addEventListener('scroll', function () {
+        var current = sections[0] ? sections[0].id : '';
+        var y = window.scrollY;
+        sections.forEach(function (sec) {
+          if (y >= sec.offsetTop - 120) current = sec.id;
+        });
+        setActive(current);
+      }, { passive: true });
+    }
+
+    /* ===== 回到顶部 ===== */
+    var toTop = $('toTop');
+    window.addEventListener('scroll', function () {
+      toTop.classList.toggle('show', window.scrollY > 300);
+    }, { passive: true });
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
